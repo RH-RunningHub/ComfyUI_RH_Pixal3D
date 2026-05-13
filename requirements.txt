@@ -1,0 +1,6 @@
+git+https://github.com/microsoft/MoGe.git
+https://github.com/LDYang694/Storages/releases/download/20260430/utils3d-0.0.2-py3-none-any.whl
+diffusers==0.37.1
+accelerate==1.13.0
+plyfile==1.1.3
+natten==0.21.0

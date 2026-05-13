@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.agents/
+.codex/
+autotune_cache.json
