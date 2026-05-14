@@ -1,6 +1,4 @@
 # Sensitive / local configuration
-config.json
-rh_config.json
 .env
 *.pem
 *.key
