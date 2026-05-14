@@ -1,7 +1,42 @@
-__pycache__/
-*.pyc
-*.pyo
+# Sensitive / local configuration
+config.json
+rh_config.json
 .env
+*.pem
+*.key
+sync.sh
+deploy.sh
+cptorh*.sh
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local agent/tooling state
 .agents/
 .codex/
 autotune_cache.json
+
+# Model weights and generated outputs
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+models/
+weights/
+output/
+save_audio/
+
+# Logs / temp
+*.log
+*.tmp

@@ -1,6 +1,11 @@
 git+https://github.com/microsoft/MoGe.git
-https://github.com/LDYang694/Storages/releases/download/20260430/utils3d-0.0.2-py3-none-any.whl
-diffusers==0.37.1
-accelerate==1.13.0
-plyfile==1.1.3
-natten==0.21.0
+huggingface_hub
+
+# Required CUDA extension source repositories. Follow the README and install matching
+# wheels/builds for your Python, PyTorch, CUDA, and GPU architecture.
+# flash_attn: https://github.com/Dao-AILab/flash-attention
+# flex_gemm: https://github.com/JeffreyXiang/FlexGEMM
+# o_voxel: https://github.com/microsoft/TRELLIS.2/tree/main/o-voxel
+# nvdiffrast: https://github.com/NVlabs/nvdiffrast
+# nvdiffrec_render: https://github.com/NVlabs/nvdiffrec
+# natten tested wheel: pip install natten==0.21.6+torch2100cu128 -f https://whl.natten.org

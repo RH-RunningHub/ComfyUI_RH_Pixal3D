@@ -1,0 +1,388 @@
+{
+  "id": "00000000-0000-0000-0000-000000000000",
+  "revision": 0,
+  "last_node_id": 10,
+  "last_link_id": 10,
+  "nodes": [
+    {
+      "id": 6,
+      "type": "Preview3D",
+      "pos": [
+        1173.946533203125,
+        132
+      ],
+      "size": [
+        400,
+        550
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "camera_info",
+          "name": "camera_info",
+          "shape": 7,
+          "type": "LOAD3D_CAMERA",
+          "link": null
+        },
+        {
+          "label": "bg_image",
+          "name": "bg_image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "label": "model_file",
+          "name": "model_file",
+          "type": "STRING,FILE_3D_GLB,FILE_3D_GLTF,FILE_3D_FBX,FILE_3D_OBJ,FILE_3D_STL,FILE_3D_USDZ,FILE_3D",
+          "widget": {
+            "name": "model_file"
+          },
+          "link": 8
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "widget_ue_connectable": {},
+        "Node name for S&R": "Preview3D",
+        "Last Time Model File": "Pixal3D_00001_ayeur_1778739698.glb",
+        "Camera Info": {
+          "position": {
+            "x": -0.23336141401139582,
+            "y": 2.452119138078951,
+            "z": -8.590980083940094
+          },
+          "target": {
+            "x": -2.03140624340319e-40,
+            "y": 2.5,
+            "z": -1.0886508995017085e-40
+          },
+          "zoom": 1,
+          "cameraType": "perspective"
+        }
+      },
+      "widgets_values": [
+        "Pixal3D_00001_ayeur_1778739698.glb",
+        ""
+      ]
+    },
+    {
+      "id": 1,
+      "type": "LoadImage",
+      "pos": [
+        100,
+        130
+      ],
+      "size": [
+        274.080078125,
+        314
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "IMAGE",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            6
+          ]
+        },
+        {
+          "label": "MASK",
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "properties": {
+        "widget_ue_connectable": {},
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "25dc498f83a943db582697ce6d5422aa0fce206432e58d418096348dc5196ae7.jpg",
+        "image"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "RunningHubPixal3DImageTo3D",
+      "pos": [
+        506.9195251464844,
+        130
+      ],
+      "size": [
+        327.458984375,
+        530
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "pipe",
+          "name": "pipe",
+          "type": "PIXAL3D_PIPE",
+          "link": 5
+        },
+        {
+          "label": "image",
+          "name": "image",
+          "type": "IMAGE",
+          "link": 6
+        },
+        {
+          "label": "mask",
+          "name": "mask",
+          "shape": 7,
+          "type": "MASK",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "asset",
+          "name": "asset",
+          "type": "PIXAL3D_ASSET",
+          "links": [
+            7
+          ]
+        },
+        {
+          "label": "camera_info",
+          "name": "camera_info",
+          "type": "STRING",
+          "links": null
+        }
+      ],
+      "properties": {
+        "widget_ue_connectable": {},
+        "Node name for S&R": "RunningHubPixal3DImageTo3D"
+      },
+      "widgets_values": [
+        2093784022,
+        "randomize",
+        "1024",
+        7.5,
+        0.7000000000000002,
+        12,
+        5,
+        7.5,
+        0.5000000000000001,
+        12,
+        3,
+        1,
+        0,
+        12,
+        3,
+        1.0000000000000002,
+        0,
+        512,
+        49152
+      ]
+    },
+    {
+      "id": 4,
+      "type": "RunningHubPixal3DSaveGLB",
+      "pos": [
+        861.3785400390625,
+        141
+      ],
+      "size": [
+        297.5679626464844,
+        130
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "asset",
+          "name": "asset",
+          "type": "PIXAL3D_ASSET",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "label": "glb_path",
+          "name": "glb_path",
+          "type": "STRING",
+          "links": [
+            8,
+            10
+          ]
+        }
+      ],
+      "properties": {
+        "widget_ue_connectable": {},
+        "Node name for S&R": "RunningHubPixal3DSaveGLB"
+      },
+      "widgets_values": [
+        200000,
+        2048,
+        true,
+        "3d/Pixal3D"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "easy saveText",
+      "pos": [
+        870.3367309570312,
+        345.455322265625
+      ],
+      "size": [
+        270,
+        150
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "label": "text",
+          "name": "text",
+          "type": "STRING",
+          "link": 10
+        },
+        {
+          "label": "image",
+          "name": "image",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "text",
+          "name": "text",
+          "type": "STRING",
+          "links": null
+        },
+        {
+          "label": "image",
+          "name": "image",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "widget_ue_connectable": {},
+        "Node name for S&R": "easy saveText"
+      },
+      "widgets_values": [
+        "",
+        "",
+        "txt",
+        true
+      ]
+    },
+    {
+      "id": 2,
+      "type": "RunningHubPixal3DModelLoader",
+      "pos": [
+        93,
+        513
+      ],
+      "size": [
+        306.9195251464844,
+        106
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "label": "pipe",
+          "name": "pipe",
+          "type": "PIXAL3D_PIPE",
+          "links": [
+            5
+          ]
+        }
+      ],
+      "properties": {
+        "widget_ue_connectable": {},
+        "Node name for S&R": "RunningHubPixal3DModelLoader"
+      },
+      "widgets_values": [
+        "flash_attn",
+        "flex_gemm",
+        true
+      ]
+    }
+  ],
+  "links": [
+    [
+      5,
+      2,
+      0,
+      3,
+      0,
+      "PIXAL3D_PIPE"
+    ],
+    [
+      6,
+      1,
+      0,
+      3,
+      1,
+      "IMAGE"
+    ],
+    [
+      7,
+      3,
+      0,
+      4,
+      0,
+      "PIXAL3D_ASSET"
+    ],
+    [
+      8,
+      4,
+      0,
+      6,
+      2,
+      "STRING,FILE_3D_GLB,FILE_3D_GLTF,FILE_3D_FBX,FILE_3D_OBJ,FILE_3D_STL,FILE_3D_USDZ,FILE_3D"
+    ],
+    [
+      10,
+      4,
+      0,
+      10,
+      0,
+      "STRING"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "0246.VERSION": [
+      0,
+      0,
+      4
+    ],
+    "ue_links": [],
+    "links_added_by_ue": [],
+    "ds": {
+      "scale": 0.9090909090909091,
+      "offset": [
+        0.8631630353109387,
+        35.14466566491352
+      ]
+    },
+    "frontendVersion": "1.23.0",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4
+}
