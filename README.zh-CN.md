@@ -1,6 +1,9 @@
 # ComfyUI_RH_Pixal3D
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+- [RunningHub 国内站](https://www.runninghub.cn/?inviteCode=rh-v1367)
+- [RunningHub 国际站](https://www.runninghub.ai/?inviteCode=rh-v1367)
+
+[English](README.md) | [简体中文](README_CN.md)
 
 ![License](https://img.shields.io/badge/License-Pixal3D%20Research-green)
 
@@ -20,7 +23,7 @@
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/your-name/ComfyUI_RH_Pixal3D.git
+git clone https://github.com/RH-RunningHub/ComfyUI_RH_Pixal3D.git
 ```
 
 在 ComfyUI 使用的同一个 Python 环境中安装 Python 依赖：
@@ -112,7 +115,7 @@ curl -L -o models/NAF/naf_release.pth https://github.com/valeoai/NAF/releases/do
 
 ## 使用
 
-在 ComfyUI 中导入 API 工作流 [`workflows/pixal3d_image_to_glb_api.json`](workflows/pixal3d_image_to_glb_api.json)。
+在 ComfyUI 中导入 API 工作流 [`examples/pixal3d_image_to_glb_api.json`](examples/pixal3d_image_to_glb_api.json)。
 
 示例工作流引用 `pai.jpg` 作为输入图片。可以在 ComfyUI 中上传自己的图片，或者将 [`examples/pai.jpg`](examples/pai.jpg) 放到 `ComfyUI/input/pai.jpg` 后直接运行示例。
 

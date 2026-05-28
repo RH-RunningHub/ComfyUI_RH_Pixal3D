@@ -1,0 +1,60 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "pai.jpg"
+    }
+  },
+  "2": {
+    "class_type": "RunningHubPixal3DModelLoader",
+    "inputs": {
+      "attention_backend": "flash_attn",
+      "sparse_conv_backend": "flex_gemm",
+      "low_vram": true
+    }
+  },
+  "3": {
+    "class_type": "RunningHubPixal3DImageTo3D",
+    "inputs": {
+      "pipe": [
+        "2",
+        0
+      ],
+      "image": [
+        "1",
+        0
+      ],
+      "seed": 42,
+      "resolution": "1024",
+      "ss_guidance_strength": 7.5,
+      "ss_guidance_rescale": 0.7,
+      "ss_sampling_steps": 12,
+      "ss_rescale_t": 5.0,
+      "shape_slat_guidance_strength": 7.5,
+      "shape_slat_guidance_rescale": 0.5,
+      "shape_slat_sampling_steps": 12,
+      "shape_slat_rescale_t": 3.0,
+      "tex_slat_guidance_strength": 1.0,
+      "tex_slat_guidance_rescale": 0.0,
+      "tex_slat_sampling_steps": 12,
+      "tex_slat_rescale_t": 3.0,
+      "mesh_scale": 1.0,
+      "extend_pixel": 0,
+      "camera_image_resolution": 512,
+      "max_num_tokens": 49152
+    }
+  },
+  "4": {
+    "class_type": "RunningHubPixal3DSaveGLB",
+    "inputs": {
+      "asset": [
+        "3",
+        0
+      ],
+      "decimation_target": 200000,
+      "texture_size": 2048,
+      "remesh": true,
+      "filename_prefix": "3d/Pixal3D"
+    }
+  }
+}

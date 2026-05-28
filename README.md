@@ -1,6 +1,9 @@
 # ComfyUI_RH_Pixal3D
 
-[English](README.md) | [简体中文](README.zh-CN.md)
+- [RunningHub China](https://www.runninghub.cn/?inviteCode=rh-v1367)
+- [RunningHub International](https://www.runninghub.ai/?inviteCode=rh-v1367)
+
+[English](README.md) | [简体中文](README_CN.md)
 
 ![License](https://img.shields.io/badge/License-Pixal3D%20Research-green)
 
@@ -20,7 +23,7 @@ Clone this repository into `ComfyUI/custom_nodes`:
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/your-name/ComfyUI_RH_Pixal3D.git
+git clone https://github.com/RH-RunningHub/ComfyUI_RH_Pixal3D.git
 ```
 
 Install Python dependencies in the same Python environment used by ComfyUI:
@@ -112,7 +115,7 @@ The `hf` command is provided by the Hugging Face CLI.
 
 ## Usage
 
-Import the API workflow from [`workflows/pixal3d_image_to_glb_api.json`](workflows/pixal3d_image_to_glb_api.json) into ComfyUI.
+Import the API workflow from [`examples/pixal3d_image_to_glb_api.json`](examples/pixal3d_image_to_glb_api.json) into ComfyUI.
 
 The workflow references `pai.jpg` as a sample input. Upload your own image in ComfyUI, or place [`examples/pai.jpg`](examples/pai.jpg) into `ComfyUI/input/pai.jpg` before running the workflow unchanged.
 
@@ -162,7 +165,7 @@ Other dependencies remain under their respective licenses.
 ## Links
 
 - [RunningHub China](https://www.runninghub.cn/?inviteCode=rh-v1367)
-- [RunningHub Global](https://www.runninghub.ai/?inviteCode=rh-v1367)
+- [RunningHub International](https://www.runninghub.ai/?inviteCode=rh-v1367)
 - [Pixal3D Model](https://huggingface.co/TencentARC/Pixal3D)
 - [Pixal3D Demo](https://huggingface.co/spaces/TencentARC/Pixal3D)
 - [MoGe](https://github.com/microsoft/MoGe)
