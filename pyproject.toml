@@ -1,7 +1,7 @@
 [project]
 name = "rh_pixal3d"
 description = "ComfyUI custom nodes for TencentARC Pixal3D image-to-3D generation and GLB export."
-version = "260528.18.50"
+version = "260601.10.33"
 license = "Pixal3D Research License" 
 requires-python = ">=3.10"
 # classifiers = [
